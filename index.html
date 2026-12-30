@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чеченский государственный университет им. А.А. Кадырова</title>
+  <link rel="icon" href="assets/chesu.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/photos/lake.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/geist-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-layout="titles">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.7"/><path d="m16.1 16.1 5 5"/></symbol>
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M1.5 12q4.1-7.3 10.5-7.3T22.5 12Q18.4 19.3 12 19.3T1.5 12Z"/><circle cx="12" cy="12" r="3.3"/></symbol>
+    <symbol id="account" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.3"/><path d="M3.8 21c.2-4.1 3.2-6.5 8.2-6.5s8 2.4 8.2 6.5"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5q-8 9.5 0 19 8-9.5 0-19Z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M11 13c1.7 1.7 3.3 2.6 4.1 2.8l1.9-2c.4-.4.8-.5 1.4-.2l3 1.6c.5.3.8.8.6 1.5-.6 3.4-2.2 5-5 4.5-3.1-.6-6.6-2.9-9.3-5.7C5 12.8 3.1 9.6 2.6 6.2 2.3 3.8 4 2.7 7 2.2c.7-.1 1.1.1 1.4.7l1.6 3.3c.3.5.2 1-.2 1.4L8 9.3c.3 1 1.5 2.3 3 3.7Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7.5-7.5L21 12l-7.5 7.5"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10.5h18M8 15h1m3 0h1"/></symbol>
+  </svg>
+
+  <main>
+    <div class="cover-scroll">
+      <div class="opening">
+        <header class="masthead">
+          <div class="service-bar">
+            <div class="frame utilities">
+              <a role="link" tabindex="0" aria-disabled="true">Сведения об образовательной организации</a>
+              <a role="link" tabindex="0" aria-disabled="true" class="hotline">
+                <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Горячая линия
+              </a>
+              <a role="link" tabindex="0" aria-disabled="true">
+                <svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Расписание
+              </a>
+              <a role="link" tabindex="0" aria-disabled="true">
+                <svg class="icon" aria-hidden="true"><use href="#account"/></svg>Личный кабинет
+              </a>
+              <a role="link" tabindex="0" aria-disabled="true" aria-label="Версия для слабовидящих">
+                <svg class="icon eye" aria-hidden="true"><use href="#eye"/></svg>
+              </a>
+              <a role="link" tabindex="0" aria-disabled="true">
+                <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Русский<svg class="icon small" aria-hidden="true"><use href="#chevron"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="frame main-row">
+            <div class="identity">
+              <img class="seal" src="assets/chesu.svg" alt="">
+              <h1>Чеченский государственный<br>университет им. А.А. Кадырова</h1>
+            </div>
+            <nav aria-label="Разделы сайта">
+              <a role="link" tabindex="0" aria-disabled="true">Университет</a>
+              <a role="link" tabindex="0" aria-disabled="true">Поступающим</a>
+              <a role="link" tabindex="0" aria-disabled="true">Студентам</a>
+              <a role="link" tabindex="0" aria-disabled="true">Сотрудникам</a>
+              <a role="link" tabindex="0" aria-disabled="true">Наука</a>
+            </nav>
+            <div class="actions">
+              <button type="button" class="search" aria-label="Поиск по сайту" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="#search"/></svg></button>
+              <button type="button" class="menu" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg>Меню</button>
+            </div>
+          </div>
+        </header>
+        <section class="features" aria-label="Новости и объявления" aria-roledescription="Карусель">
+          <article class="feature way is-current" aria-label="1 из 3" aria-roledescription="Слайд">
+            <div class="photo pic-lake" role="img" aria-label="Участники экспедиции ЧГУ над озером Кезеной-Ам"></div>
+            <div class="message">
+              <h2><span class="headline-line"><span>Карбоновый полигон</span></span> <span class="headline-line"><span>Way Carbon</span></span></h2>
+              <p>Учёные и студенты ЧГУ изучают, как горные экосистемы Кавказа поглощают углерод.</p>
+              <button class="cta" type="button" aria-disabled="true">О проекте<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button>
+            </div>
+          </article>
+          <article class="feature priority" aria-label="2 из 3" aria-roledescription="Слайд" inert>
+            <div class="photo pic-campus" role="img" aria-label="Главный корпус ЧГУ в Грозном"></div>
+            <div class="message">
+              <h2><span class="headline-line"><span>Приоритет 2030</span></span></h2>
+              <p>Программа стратегического академического лидерства</p>
+              <button class="cta" type="button" aria-disabled="true">О программе<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button>
+            </div>
+          </article>
+          <article class="feature digital" aria-label="3 из 3" aria-roledescription="Слайд" inert>
+            <div class="photo pic-ruble" aria-hidden="true"></div>
+            <div class="message">
+              <h2><span class="headline-line"><span>Цифровой рубль</span></span> <span class="headline-line"><span>Банка России</span></span></h2>
+              <p>Ответы на вопросы о переводах и оплате покупок цифровыми рублями.</p>
+              <button class="cta" type="button" aria-disabled="true">Подробнее<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button>
+            </div>
+          </article>
+          <div class="slide-controls">
+            <span class="slide-count" aria-hidden="true">01 / 03</span>
+            <button type="button" aria-label="Предыдущий баннер" class="slide-back">
+              <svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+            <button type="button" aria-label="Следующий баннер" class="slide-next">
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+            <span class="slide-status" role="status" aria-atomic="true"></span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="directory frame" id="education" aria-labelledby="education-title">
+      <div class="directory-head">
+        <h2 id="education-title">Институты и факультеты</h2>
+        <div class="study-groups" role="radiogroup" aria-label="Разделы образования"></div>
+        <div class="paging">
+          <button type="button" aria-controls="departments" aria-label="Предыдущие подразделения" id="prev">
+            <svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button type="button" aria-controls="departments" aria-label="Следующие подразделения" id="next">
+            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="departments" aria-live="polite" aria-atomic="true"></div>
+    </section>
+
+    <section class="news frame" data-view="grid" aria-labelledby="news">
+      <div class="news-head">
+        <h2 id="news">Новости университета</h2>
+        <button class="all-news" type="button" aria-disabled="true">Все новости<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <div class="stories">
+        <article class="story" data-source="https://chesu.ru/news-item?p=11573">
+          <div class="story-photo" role="img" aria-label="Команда факультета государственного управления с кубком ЧГУ">
+            <span class="story-image pic-news-quiz"></span>
+          </div>
+          <div class="story-copy">
+            <div class="story-meta">
+              <time datetime="2026-12-28">28 декабря 2026</time>
+              <span class="story-topic">Технопарк</span>
+              <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+            </div>
+            <h3>Факультет госуправления выиграл кубок Grozny Quiz</h3>
+            <p>За кубок боролись 12 команд институтов и факультетов ЧГУ. Игра прошла в шесть раундов.</p>
+          </div>
+        </article>
+        <article class="story" data-source="https://chesu.ru/news-item?p=11574">
+          <div class="story-photo" role="img" aria-label="Схема беспилотника с четырьмя ёмкостями для проб воды">
+            <span class="story-image pic-news-drone"></span>
+          </div>
+          <div class="story-copy">
+            <div class="story-meta">
+              <time datetime="2026-12-28">28 декабря 2026</time>
+              <span class="story-topic">Робототехника</span>
+              <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+            </div>
+            <h3>Ислам Магомедов создал дрон для отбора проб воды</h3>
+            <p>За один полёт аппарат берёт до четырёх проб в труднодоступных местах.</p>
+          </div>
+        </article>
+        <article class="story" data-source="https://chesu.ru/news-item?p=11570">
+          <div class="story-photo" role="img" aria-label="Участники Северо-Кавказского кейс-чемпионата с дипломами">
+            <span class="story-image pic-news-championship"></span>
+          </div>
+          <div class="story-copy">
+            <div class="story-meta">
+              <time datetime="2026-12-27">27 декабря 2026</time>
+              <span class="story-topic">Награждение</span>
+              <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+            </div>
+            <h3>В ЧГУ наградили победителей кейс‑чемпионата Северного Кавказа</h3>
+            <p>Команда ЧГУ победила в номинации «Территории и качество жизни».</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <div id="events" class="event-track" data-view="journal">
+      <section class="panel" aria-labelledby="announcements">
+      <header class="news-head">
+        <h2 id="announcements">Анонсы событий и мероприятий</h2>
+      </header>
+      <div class="events"><article class="event" tabindex="0" aria-labelledby="event-0">
+    <div class="date"><span>4</span> мая</div>
+    <div class="info"><time datetime="13:00">13:00</time><span class="format">Очно</span></div>
+    <h3 class="event-title" id="event-0">Круглый стол на тему «Особенности уголовной ответственности и наказания несовершеннолетних»</h3>
+    <div class="venue"><div><span>Юридический факультет</span><span>Грозный, бульвар Дудаева, 17а</span></div></div>
+    <span class="more" aria-hidden="true"><span>Подробнее</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+  </article>
+<article class="event" tabindex="0" aria-labelledby="event-1">
+    <div class="date"><span>5</span> мая</div>
+    <div class="info"><time datetime="14:30">14:30</time><span class="format">Очно</span></div>
+    <h3 class="event-title" id="event-1">Круглый стол, посвящённый Всемирному дню борьбы с астмой</h3>
+    <div class="venue"><div><span>РДКБ им. Е. П. Глинки</span><span>Грозный, ул. Бисултанова, 101</span></div></div>
+    <span class="more" aria-hidden="true"><span>Подробнее</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+  </article>
+<article class="event" tabindex="0" aria-labelledby="event-2">
+    <div class="date"><span>8</span> мая</div>
+    <div class="info"><time datetime="10:00">10:00</time><span class="format">Очно</span></div>
+    <h3 class="event-title" id="event-2">IV внутривузовская олимпиада</h3>
+    <div class="venue"><div><span>Медицинский институт</span><span>Грозный, ул. А. Шерипова, 32</span></div></div>
+    <span class="more" aria-hidden="true"><span>Подробнее</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+  </article>
+<article class="event" tabindex="0" aria-labelledby="event-3">
+    <div class="date"><span>30</span> мая</div>
+    <div class="info"><span class="format">Онлайн</span></div>
+    <h3 class="event-title" id="event-3">Всероссийский конкурс «Идеи, преображающие города»</h3>
+
+    <span class="more" aria-hidden="true"><span>Подробнее</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+  </article>
+<article class="event" tabindex="0" aria-labelledby="event-4">
+    <div class="date"><span>11</span> июня</div>
+    <div class="info"><time datetime="14:00">14:00</time><span class="format">Очно</span></div>
+    <h3 class="event-title" id="event-4">Всероссийская научно-практическая конференция студентов, аспирантов и молодых учёных «Юридическая наука и практика в XXI веке»</h3>
+    <div class="venue"><div><span>Юридический факультет</span><span>Грозный, бульвар Дудаева, 17а</span></div></div>
+    <span class="more" aria-hidden="true"><span>Подробнее</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+  </article></div>
+      <button class="all-news" type="button" aria-disabled="true">Показать ещё<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </section>
+    </div>
+    <section id="contacts" class="contacts frame" data-view="list" aria-labelledby="contacts-heading">
+      <h2 id="contacts-heading" class="contacts-heading">Контакты</h2>
+    <div class="layout">
+      <div class="offices">
+        <div class="campus">
+          <div class="destination"><span>364024, г. Грозный</span>ул. А. Шерипова, 32</div>
+          <article class="office">
+    <h3 class="office-name">Приёмная ректора</h3>
+    <div class="details">
+      <div class="number">+7 (8712) 29‑00‑04</div>
+      <div class="email">z.saidov@chesu.ru</div>
+    </div>
+    <div class="address">364024, г. Грозный, <span>ул. А. Шерипова, 32</span></div>
+  </article>
+<article class="office">
+    <h3 class="office-name">Отдел правового и документационного обеспечения</h3>
+    <div class="details">
+      <div class="number">+7 (8712) 29‑48‑32</div>
+      <div class="email">mail@chesu.ru</div>
+    </div>
+    <div class="address">364024, г. Грозный, <span>ул. А. Шерипова, 32</span></div>
+  </article>
+<article class="office">
+    <h3 class="office-name">Вопросы по оплате обучения</h3>
+    <div class="details">
+      <div class="number">+7 (8712) 29‑49‑26</div>
+      <div class="email">oefp_chesu@mail.ru</div>
+    </div>
+    <div class="address">364024, г. Грозный, <span>ул. А. Шерипова, 32</span></div>
+  </article>
+        </div>
+<div class="campus">
+          <div class="destination"><span>364049, г. Грозный</span>бульвар Дудаева, 17</div>
+          <article class="office">
+    <h3 class="office-name">Приёмная комиссия</h3>
+    <div class="details">
+      <div class="number">+7 (8712) 29‑55‑53</div>
+      <div class="email">pk@chesu.ru</div>
+    </div>
+    <div class="address">364049, г. Грозный, <span>бульвар Дудаева, 17</span></div>
+  </article>
+        </div>
+      </div>
+      <div class="map">
+        <div class="drawing">
+          <img class="city" src="assets/grozny.svg" loading="lazy" alt="Ректорат на улице А. Шерипова, 32 и приёмная комиссия на бульваре Дудаева, 17">
+          <span class="map-pin" style="--x:0.234375;top:63.14583333333334%">
+            <span class="map-caption">Ректорат и службы</span>
+          </span>
+          <span class="map-pin" style="--x:0.7776562499999999;top:48.520833333333336%">
+            <span class="map-caption">Приёмная комиссия</span>
+          </span>
+        </div>
+        <span class="credit">© OpenStreetMap</span>
+        <span class="route">Как добраться<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+      </div>
+    </div>
+    </section>
+  </main>
+  <footer id="footer" data-view="columns">
+    <div class="frame">
+      <div class="university">
+        <div class="brand">
+          <img alt="" class="footer-seal" src="assets/chesu.svg">
+          <p>Чеченский государственный университет<br> имени А.А. Кадырова</p>
+        </div>
+        <p class="footer-address">364024, г. Грозный, ул. А. Шерипова, 32</p>
+        <nav class="socials" aria-label="Социальные сети"><a role="link" aria-disabled="true" aria-label="ВКонтакте" data-source="https://vk.com/chesu_ru"><svg  width="20" height="12" viewBox="0 0 18 10" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8.8,10h1c0,0,0.3,0,0.5-0.2c0.1-0.2,0.1-0.5,0.1-0.5s0-1.4,0.6-1.6c0.6-0.2,1.5,1.4,2.3,2c0.7,0.5,1.2,0.4,1.2,0.4l2.3,0c0,0,1.2-0.1,0.6-1c0-0.1-0.3-0.7-1.7-2c-1.5-1.4-1.3-1.1,0.5-3.5c1.1-1.4,1.5-2.3,1.4-2.7c-0.1-0.4-0.9-0.3-0.9-0.3l-2.6,0c0,0-0.2,0-0.3,0.1c-0.1,0.1-0.2,0.3-0.2,0.3s-0.4,1.1-1,2.1c-1.2,2-1.6,2.1-1.8,2c-0.4-0.3-0.3-1.2-0.3-1.8c0-1.9,0.3-2.7-0.6-2.9C9.6,0.1,9.4,0,8.7,0C7.7,0,6.9,0,6.5,0.2C6.2,0.4,5.9,0.7,6.1,0.7c0.2,0,0.6,0.1,0.8,0.4c0.3,0.4,0.3,1.2,0.3,1.2s0.2,2.3-0.4,2.6c-0.4,0.2-0.8-0.2-1.9-2C4.3,1.9,3.9,0.9,3.9,0.9S3.9,0.7,3.7,0.6C3.5,0.5,3.3,0.4,3.3,0.4l-2.5,0c0,0-0.4,0-0.5,0.2c-0.1,0.1,0,0.4,0,0.4s2,4.6,4.2,6.9C6.5,10.1,8.8,10,8.8,10L8.8,10z"></path></svg></a><a role="link" aria-disabled="true" aria-label="Telegram" data-source="https://t.me/chesuofficial"><svg width="22" height="19" viewBox="0 0 22 19" fill="currentColor" aria-hidden="true" focusable="false"><path d="M1.54 7.93C7.2 5.46 11 3.84 12.9 3.05 18.3.8 19.42.42 20.15.41c.94-.02 1.18.6 1.12 1.52-.26 3.6-1.42 10.77-2.05 14.13-.27 1.42-.8 1.91-1.38 1.96-.96.09-1.7-.64-2.64-1.26l-4.81-3.23c-1.98-1.3-.79-2.02.43-3.19.34-.33 5.92-5.4 6.03-5.86.05-.24-.1-.44-.39-.35-.24.07-3.25 2.05-9.06 5.97-.85.58-1.63.86-2.32.84-.76-.02-2.23-.43-3.33-.78C.39 9.72-.93 9 1.54 7.93Z"/></svg></a><a role="link" aria-disabled="true" aria-label="Rutube" data-source="https://rutube.ru/channel/25502394/"><svg  width="22" height="20" viewBox="0 0 112 98" aria-hidden="true" focusable="false"><path fill="currentColor" d="M59 59.26H17.57V42.66H59c2.42 0 4.1.42 4.95 1.17.85.75 1.37 2.13 1.37 4.15v5.96c0 2.13-.52 3.51-1.37 4.26-.84.75-2.53 1.06-4.95 1.06zM61.85 27H0v71h17.57V74.9h32.39L65.32 98H85L68.06 74.79c6.24-.94 9.05-2.88 11.36-6.07 2.31-3.19 3.47-8.3 3.47-15.11v-5.32c0-4.04-.42-7.24-1.16-9.69-.74-2.45-2-4.58-3.79-6.49-1.89-1.81-4-3.09-6.52-3.94C68.9 27.43 65.74 27 61.85 27z"></path><circle cx="98.5" cy="13.5" r="13.5" fill="currentColor"></circle></svg></a><a role="link" aria-disabled="true" aria-label="Дзен" data-source="https://dzen.ru/chgu"><svg  width="18" height="18" viewBox="18 18 132 132" fill="currentColor" aria-hidden="true" focusable="false"><path d="M148.37 82.73c0-.64-.52-1.17-1.16-1.2-22.96-.87-36.94-3.8-46.72-13.58-9.8-9.8-12.72-23.78-13.59-46.8-.02-.64-.55-1.15-1.2-1.15h-2.68c-.64 0-1.17.52-1.2 1.16-.87 23-3.79 37-13.59 46.8-9.78 9.78-23.75 12.7-46.71 13.57-.64.02-1.16.55-1.16 1.2v2.68c0 .64.52 1.17 1.16 1.2 22.96.87 36.94 3.8 46.71 13.58 9.78 9.78 12.7 23.72 13.58 46.64.02.64.55 1.16 1.2 1.16h2.69c.64 0 1.17-.52 1.2-1.16.88-22.92 3.8-36.87 13.58-46.64 9.79-9.79 23.75-12.71 46.72-13.58.64-.02 1.16-.55 1.16-1.2v-2.68z"></path></svg></a><a role="link" aria-disabled="true" aria-label="Одноклассники" data-source="https://ok.ru/chesu.kadyrova95"><svg  width="14" height="22" viewBox="25 18.5 15 26" fill="currentColor" aria-hidden="true" focusable="false"><path d="M32.5 22.9a2.64 2.64 0 1 0 0 5.28 2.64 2.64 0 0 0 0-5.28zm6.36 2.64c0 3.5-2.85 6.36-6.36 6.36a6.37 6.37 0 0 1-6.36-6.36c0-3.5 2.86-6.36 6.36-6.36s6.36 2.86 6.36 6.36zm-.1 10.04a10.6 10.6 0 0 1-3.69 1.51l3.55 3.56a1.86 1.86 0 0 1-2.64 2.64l-3.5-3.5-3.5 3.5a1.87 1.87 0 0 1-2.64-2.64l3.54-3.56a10.8 10.8 0 0 1-3.69-1.52 1.86 1.86 0 0 1 2-3.15 7.66 7.66 0 0 0 8.57 0 1.86 1.86 0 0 1 2 3.15z"></path></svg></a></nav>
+      </div>
+      <div class="footer-directory">
+        <section class="study">
+          <h2>Образование</h2>
+          <ul><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/abitur"><span>Абитуриенту</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/lyceum"><span>Лицей</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/college"><span>Колледж</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/education/bsc"><span>Бакалавриат</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/education/msc"><span>Магистратура</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/education/fspecial"><span>Специалитет</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/ordinatura"><span>Ординатура</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/education/fphd"><span>Аспирантура</span></a></li></ul>
+        </section>
+        <section class="science">
+          <h2>Наука и инновации</h2>
+          <div class="research"><ul><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/science/research"><span>Основные направления научных исследований</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/section?p=73"><span>Управление по научной и инновационной деятельности</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/science/fprod"><span>Центр научно-технической информации и прогнозирования</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/sci/184-dissertation-council"><span>Диссертационные советы</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/young-scientists"><span>Совет молодых учёных и специалистов</span></a></li></ul><ul><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/scholarship-grants"><span>Гранты, конкурсы, стажировки</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/science/fconf"><span>Форумы, конференции, фестивали</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/science/fsciencecenters"><span>Центр коллективного пользования</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/cpti"><span>Центр поддержки технологий и инноваций</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/science/techpark"><span>Проектный офис</span></a></li><li><a role="link" aria-disabled="true" data-source="https://chesu.ru/scitech"><span>Научно-технический совет</span></a></li></ul></div>
+        </section>
+        <section class="resources">
+          <h2>Полезные ссылки</h2>
+          <div class="routes"><div><button class="summary" type="button" aria-disabled="true" aria-expanded="false"><span>Государственные органы и порталы</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button><div hidden><ul><li><a role="link" aria-disabled="true" data-source="https://minobrnauki.gov.ru/"><span>Министерство науки и высшего образования Российской Федерации</span></a></li><li><a role="link" aria-disabled="true" data-source="http://obrnadzor.gov.ru/ru/"><span>Федеральная служба по надзору в сфере образования и науки</span></a></li><li><a role="link" aria-disabled="true" data-source="https://minjust.gov.ru/ru/"><span>Министерство юстиции Российской Федерации</span></a></li><li><a role="link" aria-disabled="true" data-source="https://minobrnauki.gov.ru/ru/activity/other/info_koronavirus/"><span>Ситуационный центр Минобрнауки России</span></a></li><li><a role="link" aria-disabled="true" data-source="https://www.gosuslugi.ru/"><span>Портал государственных услуг РФ</span></a></li><li><a role="link" aria-disabled="true" data-source="https://bus.gov.ru/pub/top-organizations"><span>Официальный сайт для размещения информации о государственных (муниципальных) учреждениях</span></a></li></ul></div></div><div><button class="summary" type="button" aria-disabled="true" aria-expanded="false"><span>Образовательные ресурсы</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button><div hidden><ul><li><a role="link" aria-disabled="true" data-source="http://www.edu.ru/"><span>Федеральный портал «Российское образование»</span></a></li><li><a role="link" aria-disabled="true" data-source="http://window.edu.ru/"><span>Единое окно доступа к образовательным ресурсам</span></a></li><li><a role="link" aria-disabled="true" data-source="http://fcior.edu.ru/"><span>Федеральный центр информационно-образовательных ресурсов</span></a></li><li><a role="link" aria-disabled="true" data-source="https://openedu.ru/"><span>Открытое образование</span></a></li></ul></div></div><div><button class="summary" type="button" aria-disabled="true" aria-expanded="false"><span>Противодействие терроризму и экстремизму</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button><div hidden><ul><li><a role="link" aria-disabled="true" data-source="https://map.ncpti.ru/"><span>Интерактивная карта антитеррористической деятельности</span></a></li><li><a role="link" aria-disabled="true" data-source="https://ncpti.su/"><span>Национальный Центр информационного противодействия терроризму и экстремизму в образовательной среде и сети Интернет</span></a></li></ul></div></div></div>
+        </section>
+        <section class="services">
+          <h2>Сервисы</h2>
+          <div class="routes"><a role="link" aria-disabled="true" data-source="https://chesu.ru/sber"><span>Оплата обучения</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a><a role="link" aria-disabled="true" data-source="https://chesu.ru/obrkred"><span>Образовательное кредитование для студентов СПО</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a><button class="summary" type="button" aria-disabled="true" aria-expanded="false"><span>Вход в почту</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button></div>
+        </section>
+      </div>
+      <div class="legal">
+        <p>Использование новостных материалов сайта возможно только при наличии активной ссылки на <a role="link" aria-disabled="true" data-source="https://chesu.ru/"><span>https://chesu.ru</span></a></p>
+        <nav aria-label="Служебные ссылки"><a role="link" aria-disabled="true" data-source="https://chesu.ru/sveden"><span>Сведения об образовательной организации</span></a><a role="link" aria-disabled="true" data-source="https://chesu.ru/sveden/struct"><span>Структура университета</span></a><a role="link" aria-disabled="true" data-source="https://chesu.ru/en"><span>English</span></a></nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
